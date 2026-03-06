@@ -10,6 +10,7 @@ Front end
 - CSS
 - JavaScript
 - react js
+
 Back end
 - node js 
 - express
