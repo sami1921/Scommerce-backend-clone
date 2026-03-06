@@ -10,9 +10,9 @@ Front end
 - CSS
 - JavaScript
 - react js
-  Back end
-  -node js
-  -express
+Back end
+- node js 
+- express
 
 ## Author
 
